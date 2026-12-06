@@ -8,8 +8,8 @@ One line, at most 280 characters, promoting Indonesia to the world — written
 by `main.ts` to `/output/entry.txt`:
 
 > Sunrise over Bromo's smoking crater, rendang still warm from a Padang
-> stove, gamelan drifting across Ubud's rice terraces at dusk — come once,
-> and Indonesia will keep calling you back.
+> stove, gamelan drifting across Ubud's rice terraces at dusk — visit once,
+> and Indonesia will spend years calling you back.
 
 Entry for the make.fun bounty
 [Indonesia in One Line](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d).
